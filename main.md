@@ -9,7 +9,7 @@ void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   // ...
 }
-
+```
 ## Store de Captura de Informações
 O projeto utiliza a classe CaptureInfoStore para gerenciar e armazenar as informações capturadas.
 final captureInfoStore = CaptureInfoStore();
