@@ -1,5 +1,3 @@
-Teste técnico para a Target Sistemas. Usado os seguintes packages:
-
 * mobx, flutter_mobx: usado no geral para gerenciar o estado reativo no seu aplicativo, definindo observáveis, ações e computados.
 * mobx_codegen: gerar o código associado às anotações usadas no mobx.
 * flutter_mobx: integra o MobX com o Flutter, fornecendo widgets e utilitários para criar interfaces do usuário reativas que respondem automaticamente às mudanças no estado gerenciado pelo MobX.
