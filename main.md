@@ -29,7 +29,7 @@ MultiProvider(
 ```
 
 ## AppSettings
-O componente principal (AppSettings) é responsável por renderizar a interface gráfica do aplicativo.
+O componente principal (AppSettings) é responsável por carregar dados iniciais do aplicativo.
 ```dart
 runApp(
   MultiProvider(
