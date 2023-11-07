@@ -12,5 +12,33 @@ void main() async {
 ```
 ## Store de Captura de Informações
 O projeto utiliza a classe CaptureInfoStore para gerenciar e armazenar as informações capturadas.
+```dart
 final captureInfoStore = CaptureInfoStore();
 await captureInfoStore.loadInfoList();
+```
+## Provedores de Estado
+O aplicativo utiliza o Provider para gerenciar o estado global das lojas (stores). Neste caso, são fornecidas instâncias de LoginStore e CaptureInfoStore como provedores para toda a árvore de widgets.
+```dart
+MultiProvider(
+  providers: [
+    Provider<LoginStore>(create: (context) => LoginStore()),
+    Provider<CaptureInfoStore>(create: (context) => captureInfoStore),
+  ],
+  child: const AppSettings(),
+),
+```
+
+## AppSettings
+O componente principal (AppSettings) é responsável por renderizar a interface gráfica do aplicativo.
+```dart
+runApp(
+  MultiProvider(
+    providers: [
+      Provider<LoginStore>(create: (context) => LoginStore()),
+      Provider<CaptureInfoStore>(create: (context) => captureInfoStore),
+    ],
+    child: const AppSettings(),
+  ),
+);
+
+```
